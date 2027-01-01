@@ -8,7 +8,7 @@ ARG CARGO_CHEF_VERSION=0.1.78
 # =============================================================================
 # Stage 1: cargo-chef (dependency caching that survives source changes)
 # =============================================================================
-FROM rust:1.99.1-bookworm@sha256:e12566d5abc17a0da741628782cdb504b68b8961f5bfcf677936bf3e8b32de29 AS chef
+FROM rust:1.100.1-bookworm@sha256:ee8a3230f0354f37138a93947f3e75893448215e160623e125340aa2da114b1d AS chef
 ARG CARGO_CHEF_VERSION
 WORKDIR /app
 RUN apt-get update && apt-get install -y --no-install-recommends cmake && rm -rf /var/lib/apt/lists/*
